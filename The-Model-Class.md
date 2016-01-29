@@ -79,6 +79,14 @@ ABC_model = Model( propensities = [reaction_1,reaction_2,reaction_3],
                    initial_state = x_0,
                    species = species_name 
                   )
+
+print(ABC_model.propensities)
+print(ABC_model.transitions)
+print(ABC_model.initial_state)
+print(ABC_model.species)
+
+# inside a propensity
+print(ABC_model.propensities[0](ABC_model.initial_state))
 ```
 
 

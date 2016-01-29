@@ -25,9 +25,9 @@ v_3 = (1,0,-1)
 ```
 
 #### Choosing an initial vector
-By default, you should pass the model file an initial state. This can be a tuple of zeros. This can be changed later in the solver. 
+By default, you should pass the model class an initial state. This can be a tuple of zeros. This can be changed later in the solver. 
 ```python
-x_0 = (10,0,0)
+x_0 = (10,0,0) # initial populations of the three species.
 species_names = ('A','B','C')
 ```
 The tuple `species_names` contains names of the individual species names which appear in the figures.

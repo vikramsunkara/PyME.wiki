@@ -21,7 +21,7 @@ So to make an OFSP solver, you have to pass it the following:
 
 With just these three parameters, you can initialise the FSP solver. Let us consider the following code:
 
-## Initialising the Solver.
+### Initialising the Solver.
 
 ```python
 # calling the class
@@ -33,6 +33,8 @@ OFSP_ABC = OFSP_Solver(ABC_model,10,1e-6)
 In the above initialisation, we have asked to compress the state space every 10 steps and in each step a maximum of 1e-6 amount of probability can flow into the sink state.
 
 ### Stepping the Solver
+
+TODO
 
 
 

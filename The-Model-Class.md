@@ -38,7 +38,7 @@ The tuple `species_names` contains names of the individual species names which a
 ABC_model = Model( propensities = [reaction_1,reaction_2,reaction_3],
                    transitions = [v_1,v_2,v_3],
                    initial_state = x_0,
-                   species = species_name 
+                   species = species_names 
                   )
 ```
 #### Model Attributes
@@ -77,7 +77,7 @@ species_names = ('A','B','C')
 ABC_model = Model( propensities = [reaction_1,reaction_2,reaction_3],
                    transitions = [v_1,v_2,v_3],
                    initial_state = x_0,
-                   species = species_name 
+                   species = species_names 
                   )
 
 print(ABC_model.propensities)

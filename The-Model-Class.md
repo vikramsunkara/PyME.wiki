@@ -25,9 +25,21 @@ v_3 = (1,0,-1)
 ```
 
 #### Choosing an initial vector
-By default, you should pass the model file an initial state. This can be a tuple of zeros. This can be changed later in the solver.
+By default, you should pass the model file an initial state. This can be a tuple of zeros. This can be changed later in the solver. 
 ```python
-initial_states = (10,0,0)
+x_0 = (10,0,0)
+species_names = ('A','B','C')
+```
+The tuple `species_names` contains names of the individual species names which appear in the figures.
+
+#### Putting it all together
+
+```python
+ABC_model = Model( propensities = [reaction1,reaction2,reaction3],
+                   transitions = [v1,v2,v3],
+                   initial_state = x_0,
+                   species = species_name 
+                  )
 ```
 
 

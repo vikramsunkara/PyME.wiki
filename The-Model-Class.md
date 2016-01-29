@@ -69,7 +69,7 @@ v_1 = (-1,1,0)
 v_2 = (0,-1,1)
 v_3 = (1,0,-1)
 
-# Starting State
+# starting state
 x_0 = (10,0,0) # initial populations of the three species.
 species_names = ('A','B','C')
 

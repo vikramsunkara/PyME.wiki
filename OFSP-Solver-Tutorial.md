@@ -15,9 +15,9 @@ In this tutorial we will construct a OFSP solver and evolve it through time. We 
 ```
 So to make an OFSP solver, you have to pass it the following:
 
->  `model`, CMEPY model class
-> `compress_window' : the number of steps after which a compression should happen
-> `step_error` :
+*  `model`, CMEPY model class
+* `compress_window' : the number of steps after which a compression should happen
+* `step_error` :
 
 
 

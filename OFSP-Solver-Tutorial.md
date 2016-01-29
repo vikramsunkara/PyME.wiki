@@ -5,7 +5,7 @@ In this tutorial we will construct a OFSP solver and evolve it through time. We 
     # Constructor
 	def __init__(self,model,compress_window,step_error,expander_name="SE1",validity_test=None):
 		"""
-		@brief OFSP solver for approximation the CME for a given model over time.
+		@brief OFSP solver for approximating the CME for a given model over time.
 		@param model 			: CMEPY Model Class.
 		@param compress_window 	: int , number of steps before compressing the domain.
 		@param step_error		: float, global error allowed in the sink state per step.

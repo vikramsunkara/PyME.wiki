@@ -15,9 +15,22 @@ In this tutorial we will construct a OFSP solver and evolve it through time. We 
 ```
 So to make an OFSP solver, you have to pass it the following:
 
-*  `model`, CMEPY model class
-* `compress_window' : the number of steps after which a compression should happen
-* `step_error` :
+*  `model`: CMEPY model class.
+* `compress_window` : the number of steps after which a compression should happen.
+* `step_error` : the amount of probability allowed to flow into the sink state in a single step of the solver.
+
+With just these three parameters, you can initialise the FSP solver. Let us consider the following code:
+
+```python
+# calling the class
+from pyme.OFSP import OFSP_Solver
+
+OFSP_ABC = OFSP_Solver(ABC_model,10,1e-6)
+```
+In the above initialisation, we have asked to compress the state space every 10 steps and in each step a maximum of 1e-6 amount of probability can flow into the sink state.
+
+
+```
 
 
 

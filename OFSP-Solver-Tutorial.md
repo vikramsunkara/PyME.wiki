@@ -25,6 +25,7 @@ With just these three parameters, you can initialise the FSP solver. Let us cons
 # calling the class
 from pyme.OFSP import OFSP_Solver
 
+# OFSP solver for the ABC model
 OFSP_ABC = OFSP_Solver(ABC_model,10,1e-6)
 ```
 In the above initialisation, we have asked to compress the state space every 10 steps and in each step a maximum of 1e-6 amount of probability can flow into the sink state.

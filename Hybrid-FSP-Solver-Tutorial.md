@@ -107,5 +107,84 @@ The Hybrid FSP solver also has the functions:
 like in the [OFSP solver](OFSP Solver Tutorial).
 
 ## Caution: Plotting
-The Hybrid Solver uses the same plotting widget as the OFSP solver, hence care must be taken care when interpreting the marginal. The deterministically considered species will give a marginal in the widget, but this is not the true marginal, it is only how much probability is associated to the corresponding conditional expectation value. Which is meaningless. 
+The Hybrid Solver uses the same plotting widget as the OFSP solver, hence care must be taken care when interpreting the marginal. The deterministically considered species will give a marginal in the widget, but this is not the true marginal, it is only how much probability is associated to the corresponding conditional expectation value. Which is meaningless. Only interpret the marginals of the stochastically considered species.
+
+# Source Code
+
+```python
+#import model
+from Zombie_model import * 
+
+
+# import Hybrid Solver
+
+from pyme.Hybrid_FSP import Hybrid_FSP_solver
+
+"""
+("S_1 = Zombies","S_2 = People")
+* S_1 is considered stochastic 
+* S_2 will be approximated by marginal distributions
+"""
+stoc_vector = np.array([True,False]) 
+
+# initialising the Hybrid Solver
+Zombie_solver = Hybrid_FSP_solver(Zombie_model,stoc_vector,"MRCE",1e-7)
+Zombie_solver.set_initial_values(Zombie_OFSP.domain_states,Zombie_OFSP.p,t=Zombie_OFSP.t)
+
+
+T = np.arange(Zombie_OFSP.t,2.0,0.1)
+
+for t in T:
+	Zombie_solver.step(t)
+	Zombie_solver.print_stats
+
+Zombie_solver.plot()
+```
+
+# Source Code Zombie Model
+```python
+from pyme.model import Model
+
+# Coefficents
+
+c_1, c_2, c_3, c_4, c_5 = 2.0, 2.5, 0.0, 75.0, 0.2
+
+# Reactions
+
+# S_1 -> *
+r1 = lambda *x : c_1*x[0]
+v1 = (-1,0)
+
+# S_2 -> *
+r2 = lambda *x: c_2 *x[1]
+v2 = (0,-1)
+
+# *> S_1
+r3 = lambda *x : c_3
+v3 = (1,0)
+
+# * -> S_2
+r4 = lambda *x : c_4
+v4 = (0,1)
+
+#S_1 + S_2 -> S_1 + S_1
+r5 = lambda *x : c_5*x[0]*x[1]
+v5 = (1,-1)
+
+Zombie_model = Model( propensities = [r1,r2,r4,r5],
+						transitions = [v1,v2,v4,v5],
+						species = ("S_1 = Zombies","S_2 = People"),
+						initial_state = (1,30)
+	)
+
+## We run a small OFSP to make the state space more regular.
+
+from pyme.OFSP import OFSP_Solver
+
+Zombie_OFSP = OFSP_Solver(Zombie_model,10,1e-6)
+
+Zombie_OFSP.step(0.1)
+
+Zombie_OFSP.plot()
+```
 

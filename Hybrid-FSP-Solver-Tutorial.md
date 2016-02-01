@@ -96,6 +96,7 @@ for t in T:
 	Zombie_solver.step(t)
 	Zombie_solver.print_stats
 
+Zombie_solver.plot()
 ``` 
 
 The Hybrid FSP solver also has the functions:

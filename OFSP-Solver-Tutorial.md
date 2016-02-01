@@ -97,6 +97,7 @@ OFSP_ABC.plot(inter=True)
 ```
 If you put the plot function inside the time loop and set `inter = True`, then at each step the marginals would be redrawn and you would have a ongoing visual. *Caution: Matplotlib's interactive mode is a bit funny, you will have to turn off the interactive mode manually to plot other items afterwards*
 
+![Marginal Distribution](https://github.com/vikramsunkara/PyME/blob/master/pyme/Tutorial/ABC_model.png)
 ### Probing States
 
 You can ask the solver to keep track of particular states at particular points in time. To do so, you need to stack the states you wish to probe into a numpy matrix with dimensions *( num of species , num of states to probe)*. Then calling the function `OFSP_Solver.probe_states(X)` will store the data internally.
@@ -112,7 +113,7 @@ OFSP_ABC.probe_states(X)
 ### To plot the probed and checked data.
 OFSP_ABC.plot_checked()
 ```
-
+![Marginal Distribution](https://github.com/vikramsunkara/PyME/blob/master/pyme/Tutorial/ABC_probed.png)
 ## Attributes 
 
 The OFSP solver has the following attributes

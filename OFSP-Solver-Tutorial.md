@@ -21,7 +21,7 @@ So to make an OFSP solver, you have to pass it the following:
 
 With just these three parameters, you can initialise the FSP solver. Let us consider the following code:
 
-### Initialising the Solver.
+### Initialising the Solver
 
 ```python
 # calling the class
@@ -42,6 +42,12 @@ for t in T:
 ```
 **Caution: Please take sensible step sizes. If the density is transient, then smaller step sizes are appropriate to handle the domain expansion appropriately.**
 
+You can check point the state space and the probability distribution at different points in time.
+
+```python
+OFSP_ABC.check_point()
+```
+
 ### Plotting Marginals
 ```python
 # non interactive
@@ -51,4 +57,6 @@ OFSP_ABC.plot(inter=True)
 ```
 If you put the plot function inside the time loop and set `inter = True`, then at each step the marginals would be redrawn and you would have a ongoing visual. *Caution: Matplotlib's interactive mode is a bit funny, you will have to turn off the interactive mode manually to plot other items afterwards*
 
+### Probing States
 
+You can ask the solver to keep track of particular states at particular points in time. To do so, you need to stack the states you wish to probe into a numpy matrix with dimensions *( num of species , num of states to probe)*. Then calling the function `python OFSP_Solver.probe_states(X)` will store 

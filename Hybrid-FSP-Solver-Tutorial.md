@@ -5,7 +5,7 @@ We construct a hybrid approximation of the Zombie model. This model was first an
 The model has two species *S_1 (Zombies) * and *S_2 (Humans)* These undergo the following reactions:
 
 Reactions | Propensity | Stoichiometry
-======================================
+----------|------------|---------------
 S_1 -> * | 2.0 x [S_1] | (-1,0)
  
 

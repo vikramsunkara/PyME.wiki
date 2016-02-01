@@ -33,7 +33,7 @@ OFSP_ABC = OFSP_Solver(ABC_model,10,1e-6)
 In the above initialisation, we have asked to compress the state space every 10 steps and in each step a maximum of 1e-6 amount of probability can flow into the sink state.
 
 #### Validity Test
-Validity test is the passing of a function with which you can restrict the addition of states which are not in the state space. For example: If a specie could only take on two states, 1 or 0, then you can write a function which checks all new states added to the solver are valid. The function must take a matrix `X` which has shape *(num of species, num of states)* and then returns a boolean vector of length *num of states*. *** By default a non zero validity function is set.*** For the example of the ABC model, we can write a new one which conserves the total population.
+Validity test is the passing of a function with which you can restrict the addition of states which are not in the state space. For example: If a specie could only take on two states, 1 or 0, then you can write a function which checks all new states added to the solver are valid. The function must take a matrix `X` which has shape *(num of species, num of states)* and then returns a boolean vector of length *num of states*. ** By default a non zero validity function is set.** For the example of the ABC model, we can write a new one which conserves the total population.
 
 ```python
 def validity_func(X):

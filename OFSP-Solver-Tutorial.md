@@ -3,14 +3,21 @@ In this tutorial we will construct a OFSP solver and evolve it through time. We 
 
 ```python
     # Constructor
-	def __init__(self,model,compress_window,step_error,expander_name="SE1",validity_test=None):
+		def __init__(self,model,compress_window,step_error,expander_name="SE1",validity_test=None):
 		"""
-		@brief OFSP solver for approximating the CME for a given model over time.
-		@param model 			: CMEPY Model Class.
-		@param compress_window 	: int , number of steps before compressing the domain.
-		@param step_error		: float, global error allowed in the sink state per step.
-		@param expander_name 	: str , "SE1" Simple N-step expander.
-		@param validity_test	: func , Validity function on default looking for non negative states
+		OFSP solver for solving the CME for a given model over time.
+
+		Parameters
+		------------------------
+		model 			: CMEPY Model Class
+		compress_window : int , 
+							number of steps before compressing the domain.
+		step_error		: float, 
+							global error allowed in the sink state per step.
+		expander_name 	: str , 
+							"SE1" Simple N-step expander.
+		validity_test	: func , 
+							Validity function is by default looking for non negative states
 		"""
 ```
 So to make an OFSP solver, you have to pass it the following:

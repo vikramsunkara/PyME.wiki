@@ -103,7 +103,9 @@ The Hybrid FSP solver also has the functions:
 * `check_point`
 * `plot`
 * `plot_checked`
+
 like in the [OFSP solver](OFSP Solver Tutorial).
 
-
+## Caution: Plotting
+The Hybrid Solver uses the same plotting widget as the OFSP solver, hence care must be taken care when interpreting the marginal. The deterministically considered species will give a marginal in the widget, but this is not the true marginal, it is only how much probability is associated to the corresponding conditional expectation value. Which is meaningless. 
 

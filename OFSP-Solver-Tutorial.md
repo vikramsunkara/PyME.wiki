@@ -59,8 +59,13 @@ If you put the plot function inside the time loop and set `inter = True`, then a
 
 ### Probing States
 
-You can ask the solver to keep track of particular states at particular points in time. To do so, you need to stack the states you wish to probe into a numpy matrix with dimensions *( num of species , num of states to probe)*. Then calling the function `python OFSP_Solver.probe_states(X)` will store the data internally.
+You can ask the solver to keep track of particular states at particular points in time. To do so, you need to stack the states you wish to probe into a numpy matrix with dimensions *( num of species , num of states to probe)*. Then calling the function `OFSP_Solver.probe_states(X)` will store the data internally.
 
 ```python
 
+X = np.zeros((3,2))
+X[:,0] = [8,2,0]
+X[:,1] = [7,2,1]
+
+OFSP_ABC.probe_states(X)
 ```

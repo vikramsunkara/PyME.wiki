@@ -84,7 +84,7 @@ OFSP_ABC.probe_states(X)
 ## Attributes 
 
 The OFSP solver has the following attributes
-> `t` : Current time point of the solver.
-> `domain_states` : the current adaptive state space.
-> 'p' : the current probability distribution.
-> 'sink' : Probability lost so far into the sink state.
+* `t` : Current time point of the solver.
+* `domain_states` : the current adaptive state space.
+* `p` : the current probability distribution.
+* 'sink' : Probability lost so far into the sink state.

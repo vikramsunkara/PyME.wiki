@@ -24,8 +24,8 @@ class OFSP_Solver:
 		[ time , num of state, prob in sink, number of steps to compression ].
 
 	"""
-                # Constructor
-		def __init__(self,model,compress_window,step_error,expander_name="SE1",validity_test=None):
+
+	def __init__(self,model,compress_window,step_error,expander_name="SE1",validity_test=None):
 		"""
 		OFSP solver for solving the CME for a given model over time.
 

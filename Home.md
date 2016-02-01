@@ -15,9 +15,9 @@ The key ingredient in setting up a model is understanding how the CMEPY's model 
 
 * [The Model Class](https://github.com/vikramsunkara/PyME/wiki/The-Model-Class)
 * [Setting up an OFSP Solver](OFSP Solver Tutorial)
-* Setting up a Hybrid Solver
-* Check Pointing and Probing
-* Plotting Marginals
+* [Setting up a Hybrid Solver](Hybrid-FSP-Solver-Tutorial)
+* Check Pointing and Probing (..coming soon)
+* Plotting Marginals(..coming soon)
  
 
 

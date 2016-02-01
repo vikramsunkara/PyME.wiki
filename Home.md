@@ -14,7 +14,7 @@ All three methods use an adaptive state space to solve their respective equation
 The key ingredient in setting up a model is understanding how the CMEPY's model class works. Consider reading the following tutorials for insights into this class:
 
 * [The Model Class](https://github.com/vikramsunkara/PyME/wiki/The-Model-Class)
-* Setting up an OFSP Solver
+* [Setting up an OFSP Solver](OFSP Solver Tutorial)
 * Setting up a Hybrid Solver
 * Check Pointing and Probing
 * Plotting Marginals

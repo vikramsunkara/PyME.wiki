@@ -61,21 +61,26 @@ The model file for this is given in [link]. We evolve the system forward to `t=0
 ## Initialising the Hybrid Solver.
 
 ```python
-#import model
+#importing model
 from Zombie_model import * 
-
-
 # import Hybrid Solver
-
 from pyme.Hybrid_FSP import Hybrid_FSP_solver
-
+```
+We wish to split the system and treat the Zombies stochastically and the People as conditional expectations
+```python
 """
 ("S_1 = Zombies","S_2 = People")
 * S_1 is considered stochastic 
 * S_2 will be approximated by marginal distributions
 """
 stoc_vector = np.array([True,False]) 
-
+```
+To initialise the Hybrid FSP solver, you need to minimum pass the following variables:
+* `model` a CMEPY model class 
+* `stoc_vector` array saying which species should be considered stochastic
+* `model` "HL" or "MRCE"
+* `sink_error` maximum probability allowed into the sink state before expanding the domain
+```python
 # initialising the Hybrid Solver
 Zombie_solver = Hybrid_FSP_solver(Zombie_model,stoc_vector,"MRCE",1e-7)
 Zombie_solver.set_initial_values(Zombie_OFSP.domain_states,Zombie_OFSP.p,t=Zombie_OFSP.t)

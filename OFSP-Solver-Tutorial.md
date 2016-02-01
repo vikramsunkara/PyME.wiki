@@ -38,8 +38,12 @@ In the above initialisation, we have asked to compress the state space every 10 
 T = np.arange(0.01,1.0,0.01)
 for t in T:
     OFSP_ABC.step(t)
-    OFSP_ABC.print_stats
+    OFSP_ABC.print_stats # Prints some information of where the solver is.
 ```
-**Caution: Please take appropriate step sizes, if the density transient, then smaller step sizes are appropriate as to handle the domain expansion appropriately.**
+**Caution: Please take sensible step sizes. If the density is transient, then smaller step sizes are appropriate to handle the domain expansion appropriately.**
+
+### Plotting Marginals
+
+
 
 

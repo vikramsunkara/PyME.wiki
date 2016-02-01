@@ -34,7 +34,12 @@ In the above initialisation, we have asked to compress the state space every 10 
 
 ### Stepping the Solver
 
-TODO
-
+```python
+T = np.arange(0.01,1.0,0.01)
+for t in T:
+    OFSP_ABC.step(t)
+    OFSP_ABC.print_stats
+```
+**Caution: Please take appropriate step sizes, if the density transient, then smaller step sizes are appropriate as to handle the domain expansion appropriately.**
 
 

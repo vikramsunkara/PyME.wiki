@@ -17,7 +17,7 @@ The model file for this is given in [link]. We evolve the system forward to `t=0
 
 ## Initialising the Hybrid Solver.
 
-```
+```python
 #import model
 from Zombie_model import * 
 

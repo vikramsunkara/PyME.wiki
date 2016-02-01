@@ -2,6 +2,28 @@
 In this tutorial we will construct a OFSP solver and evolve it through time. We will use the model (A -> B -> C) from the [model class tutorial](The Model Class).
 
 ```python
+class OFSP_Solver:
+	"""
+	Attributes
+	------------------------
+
+	domain_states : ndarray 
+		the states that the density is being computed over. They are stacked in a matrix of shape (num species, num states)
+
+	p : ndarray
+		the probability density vector. shape (num states,).
+
+	t : float
+	    time at which the solver is at.
+	
+	sink : float
+		amount of probability that has accumulated in the sink state.
+
+	print_stats : list
+		a list of statistics that the solver is at.
+		[ time , num of state, prob in sink, number of steps to compression ].
+
+	"""
                 # Constructor
 		def __init__(self,model,compress_window,step_error,expander_name="SE1",validity_test=None):
 		"""

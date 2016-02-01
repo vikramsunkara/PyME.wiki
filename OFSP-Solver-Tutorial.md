@@ -79,6 +79,9 @@ X[:,0] = [8,2,0]
 X[:,1] = [7,2,1]
 
 OFSP_ABC.probe_states(X)
+
+### To plot the probed data
+OFSP_ABC.plot_probed()
 ```
 
 ## Attributes 

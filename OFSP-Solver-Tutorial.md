@@ -43,7 +43,12 @@ for t in T:
 **Caution: Please take sensible step sizes. If the density is transient, then smaller step sizes are appropriate to handle the domain expansion appropriately.**
 
 ### Plotting Marginals
-
-
+```python
+# non interactive
+OFSP_ABC.plot()
+# interactive
+OFSP_ABC.plot(inter=True)
+```
+If you put the plot function inside the time loop and set `inter = True`, then at each step the marginals would be redrawn and you would have a ongoing visual. *Caution: Matplotlib's interactive mode is a bit funny, you will have to turn off the interactive mode manually to plot other items afterwards*
 
 

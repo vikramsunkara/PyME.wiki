@@ -87,6 +87,23 @@ Zombie_solver.set_initial_values(Zombie_OFSP.domain_states,Zombie_OFSP.p,t=Zombi
 ```
 Here we are using the `'MRCE'`, Model Reduction by Conditional Expectations as the hybrid method. We initialise with the OFSP domain states and probability at time point `t=0.1`.
 
+## Stepping the Hybrid Solver
+
+```python
+T = np.arange(Zombie_OFSP.t,2.0,0.1)
+
+for t in T:
+	Zombie_solver.step(t)
+	Zombie_solver.print_stats
+
+``` 
+
+The Hybrid FSP solver also has the functions:
+* `probe_states`
+* `check_point`
+* `plot`
+* `plot_checked`
+like in the [OFSP solver](OFSP Solver Tutorial).
 
 
 

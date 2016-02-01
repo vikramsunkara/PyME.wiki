@@ -98,7 +98,7 @@ The OFSP solver has the following attributes
 import numpy as np
 
 # Importing the model class
-from ABC_model import ABC_model
+from pyme.Tutorial.ABC_model import ABC_model
 
 # calling the class
 from pyme.OFSP import OFSP_Solver

@@ -43,7 +43,7 @@ class Hybrid_FSP_solver:
 ```
 
 
-We construct a hybrid approximation of the Zombie model. This model was first analysed by Jahnke 2011, parameters can be found in * "ON REDUCED MODELS FOR THE CHEMICAL MASTER EQUATION", MULTISCALE MODEL. SIMUL, Vol. 9, No. 4, pp. 1646-1676 *
+We construct a hybrid approximation of the [Zombie model](#source code zombie model). This model was first analysed by Jahnke 2011, parameters can be found in * "ON REDUCED MODELS FOR THE CHEMICAL MASTER EQUATION", MULTISCALE MODEL. SIMUL, Vol. 9, No. 4, pp. 1646-1676 *
 
 The model has two species *S_1 (Zombies) * and *S_2 (Humans)* These undergo the following reactions:
 

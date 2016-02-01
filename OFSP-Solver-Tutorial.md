@@ -37,7 +37,7 @@ Validity test is the passing of a function with which you can restrict the addit
 
 ```python
 def validity_func(X):
-  return np.sum(X,axis=0) == 10 # since we started with 10 states.
+  return np.sum(np.abs(X),axis=0) == 10 # since we started with 10 states.
 # The solver initialisation would look like
 OFSP_ABC = OFSP_Solver(ABC_model,10,1e-6,validity_test = validity_func)
 ```

@@ -50,7 +50,7 @@ print(ABC_model.initial_state)
 print(ABC_model.species)
 
 # inside a propensity
-print(ABC_model.propensities[0](ABC_model.initial_state))
+print(ABC_model.propensities[0](*ABC_model.initial_state))
 ```
 
 
@@ -86,7 +86,7 @@ print(ABC_model.initial_state)
 print(ABC_model.species)
 
 # inside a propensity
-print(ABC_model.propensities[0](ABC_model.initial_state))
+print(ABC_model.propensities[0](*ABC_model.initial_state))
 ```
 
 

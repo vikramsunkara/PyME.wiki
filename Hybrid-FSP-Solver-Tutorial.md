@@ -1,5 +1,48 @@
 # Hybrid FSP Solver Tutorial
 
+The hybrid FSP solver has the following parameters and attributes:
+
+```python
+class Hybrid_FSP_solver:
+	"""
+	Hybrid FSP solver class 
+
+	Attributes
+	----------------------------
+
+	domain_states : ndarray
+			The states of the hybrid state space with the conditional expectations substituted in the respective positions
+			shape (num of species, num of states)
+	p : ndarray
+			marginal probability vector. shape (num of states)
+	t : float
+			time point of the solver
+	print_stats : List
+			some statistics of where the solver is at
+
+	"""
+
+	def __init__(self,model,stoc_vector,model_name,sink_error,jac=None):
+		"""
+		Hybrid_FSP_Solver which can compute MRCE and HL hybrid approximations for a given model. 
+
+		Parameters
+		----------------------------------
+		model 		: model.Model
+		stoc_vector : numpy.ndarray  
+		model_name 	: str
+						 	'MRCE' or 'HL'.
+		sink_error 	: float
+							 maximum error allowed in the sink state.
+		jac 		: (List of Functions)
+							 The jacobian of the propensity functions.
+		
+		@return Hybrid_FSP_Solver	
+		"""
+
+```
+
+
 We construct a hybrid approximation of the Zombie model. This model was first analysed by Jahnke 2011, parameters can be found in * "ON REDUCED MODELS FOR THE CHEMICAL MASTER EQUATION", MULTISCALE MODEL. SIMUL, Vol. 9, No. 4, pp. 1646-1676 *
 
 The model has two species *S_1 (Zombies) * and *S_2 (Humans)* These undergo the following reactions:

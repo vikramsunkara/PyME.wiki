@@ -3,7 +3,7 @@
 
 PyME is a adaptive state space based solver for the Chemical Master Equation. 
 
-There are three main solvers implemented are:
+There are three main solvers implemented:
 
 * The Optimal Finite State Projection Method (OFSP)
 * Model Reduction By Conditional Expectation Method (MRCE)
